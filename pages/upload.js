@@ -44,7 +44,7 @@ export default function Upload() {
     formData.append('image', file);
 
     try {
-      const res = await fetch('https://your-render-app.onrender.com/api/predict', {
+      const res = await fetch('https://plant-disease-detection-web-backend.onrender.com/api/predict', {
         method: 'POST',
         body: formData,
         credentials: 'include',

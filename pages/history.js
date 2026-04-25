@@ -15,7 +15,7 @@ export default function History() {
       return;
     }
 
-    fetch('https://your-render-app.onrender.com/api/history', {
+    fetch('https://plant-disease-detection-web-backend.onrender.com/api/history', {
       credentials: 'include',
     })
       .then((res) => res.json())
@@ -63,7 +63,7 @@ export default function History() {
             {history.map((item) => (
               <div key={item.id} className="bg-white rounded-lg shadow-md p-4">
                 <img
-                  src={`https://your-render-app.onrender.com${item.image_path}`}
+                  src={`https://plant-disease-detection-web-backend.onrender.com${item.image_path}`}
                   alt={item.disease_name}
                   className="w-full h-48 object-cover rounded-lg mb-4"
                 />

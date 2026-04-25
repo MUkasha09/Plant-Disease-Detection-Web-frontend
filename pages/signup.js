@@ -16,7 +16,7 @@ export default function Signup() {
     setLoading(true);
 
     try {
-      const res = await fetch('https://your-render-app.onrender.com/api/auth/register', {
+      const res = await fetch('https://plant-disease-detection-web-backend.onrender.com/api/auth/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ username, email, password }),

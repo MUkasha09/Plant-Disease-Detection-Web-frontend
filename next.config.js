@@ -2,13 +2,13 @@
 const nextConfig = {
   reactStrictMode: true,
   images: {
-    domains: ['your-render-app.onrender.com'],
+    domains: ['plant-disease-detection-web-backend.onrender.com'],
   },
   async rewrites() {
     return [
       {
         source: '/api/:path*',
-        destination: 'https://your-render-app.onrender.com/api/:path*',
+        destination: 'https://plant-disease-detection-web-backend.onrender.com/api/:path*',
       },
     ];
   },
